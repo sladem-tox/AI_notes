@@ -27,3 +27,7 @@ A curated starting point for learning the mathematics and programming foundation
 - [AlphaFold](https://github.com/google-deepmind/alphafold) - Open-source code and usage instructions for protein structure prediction.
 - [AlphaFold Protein Structure Database](https://alphafold.ebi.ac.uk/) - Predicted protein structures for many organisms and proteomes.
 - [ESM](https://github.com/facebookresearch/esm) - Open-source protein language models and tools for representation learning.
+
+
+## Blogs
+- [Practical Cheminformatics](https://patwalters.github.io/)
